@@ -1,6 +1,6 @@
 # PlankDB
 
-[![Release](https://img.shields.io/github/v/release/swampus/plank-db?label=release)](https://github.com/swampus/plank-db/releases/tag/v0.2.0)
+[![Release](https://img.shields.io/badge/release-v0.2.0-blue)](https://github.com/swampus/plank-db/releases/tag/v0.2.0)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/qosf/awesome-quantum-software#quantum-tools)
 
 **Experimental quantum-assisted key-value store and reversible oracle compiler — Java, Spring Boot, Python, and Qiskit.**
